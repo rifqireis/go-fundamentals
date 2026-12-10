@@ -1,6 +1,6 @@
 # go-fundamentals
 
-Latihan fondasi Go: rekursi (linear & bercabang) dan Binary Search Tree (BST) lengkap dengan unit test.
+Latihan fondasi Go (Fase 0): rekursi linear/bercabang, Binary Search Tree (BST), dan unit test.
 
 ## Menjalankan Test
 
